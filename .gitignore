@@ -1,0 +1,11 @@
+build/
+bin/
+*.o
+*.out
+*.exe
+*.obj
+*.so
+*.a
+*.dll
+*.log
+.vscode/
